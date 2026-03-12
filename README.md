@@ -31,9 +31,6 @@
         <li>🌍 Languages: Hungarian (Native), English (C1).</li>
       </ul>
     </td>
-    <td width="40%" align="center" style="border: none;">
-      <img src="https://media.tenor.com/p_x0Gz26z7AAAAAC/coding-hacker.gif" width="250" alt="Cybersecurity Hacker GIF" style="border-radius: 10px;" />
-    </td>
   </tr>
 </table>
 
