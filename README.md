@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=282a36&height=200&section=header&text=Hi%20there,%20I'm%20Máté!%20👋&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ff79c6&descAlignY=55&descAlign=50" alt="Header Banner" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=IT+Intern+👨‍💻;Computer+Engineering+Student+🎓;Cybersecurity+Enthusiast+🔐;Ethical+Hacking+Advocate+🛡️" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=IT+Intern;Computer+Engineering+Student;Cybersecurity+Enthusiast;Ethical+Hacking+Advocate" alt="Typing SVG" />
   </a>
   
   <br>
@@ -32,7 +32,7 @@
       </ul>
     </td>
     <td width="40%" align="center" style="border: none;">
-      <img src="https://media.giphy.com/media/qgQUggCGvnkNC/giphy.gif" width="250" alt="Cybersecurity Hacker GIF" style="border-radius: 10px;" />
+      <img src="https://media.tenor.com/p_x0Gz26z7AAAAAC/coding-hacker.gif" width="250" alt="Cybersecurity Hacker GIF" style="border-radius: 10px;" />
     </td>
   </tr>
 </table>
